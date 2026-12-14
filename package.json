@@ -1,0 +1,12 @@
+{
+  "name": "mars-node-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal container app: a single WebSocket endpoint on $PORT, configured through environment variables",
+  "scripts": {
+    "start": "node start.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
